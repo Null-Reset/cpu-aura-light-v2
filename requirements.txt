@@ -1,0 +1,10 @@
+# CPU Aura Light V2 依赖
+# 核心：无额外依赖（纯 Win32 + ctypes）
+# 音乐模式可选依赖：
+pyaudiowpatch>=0.2
+numpy>=1.24
+# 托盘菜单
+pystray>=0.19
+Pillow>=10.0
+# 键盘快捷键
+pynput>=1.8
